@@ -1,6 +1,1631 @@
 {
   "events": [
     {
+      "date": "17210127",
+      "file": "solar-17210127.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17210724",
+      "file": "solar-17210724.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17211219",
+      "file": "solar-17211219.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17220117",
+      "file": "solar-17220117.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17220613",
+      "file": "solar-17220613.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17221208",
+      "file": "solar-17221208.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17230603",
+      "file": "solar-17230603.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17231127",
+      "file": "solar-17231127.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17240522",
+      "file": "solar-17240522.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17241115",
+      "file": "solar-17241115.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17250413",
+      "file": "solar-17250413.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17250512",
+      "file": "solar-17250512.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17251006",
+      "file": "solar-17251006.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17251104",
+      "file": "solar-17251104.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17260402",
+      "file": "solar-17260402.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17260925",
+      "file": "solar-17260925.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17270322",
+      "file": "solar-17270322.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17270915",
+      "file": "solar-17270915.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17280310",
+      "file": "solar-17280310.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17280904",
+      "file": "solar-17280904.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17290129",
+      "file": "solar-17290129.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17290227",
+      "file": "solar-17290227.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17290726",
+      "file": "solar-17290726.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17290824",
+      "file": "solar-17290824.kml",
+      "kind": "Pb"
+    },
+    {
+      "date": "17300118",
+      "file": "solar-17300118.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17300715",
+      "file": "solar-17300715.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17310108",
+      "file": "solar-17310108.kml",
+      "kind": "Tm"
+    },
+    {
+      "date": "17310704",
+      "file": "solar-17310704.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17311229",
+      "file": "solar-17311229.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17320622",
+      "file": "solar-17320622.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17321117",
+      "file": "solar-17321117.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17321217",
+      "file": "solar-17321217.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17330513",
+      "file": "solar-17330513.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17331106",
+      "file": "solar-17331106.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17340503",
+      "file": "solar-17340503.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17341026",
+      "file": "solar-17341026.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17350423",
+      "file": "solar-17350423.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17351016",
+      "file": "solar-17351016.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17360312",
+      "file": "solar-17360312.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17360411",
+      "file": "solar-17360411.kml",
+      "kind": "Pb"
+    },
+    {
+      "date": "17360905",
+      "file": "solar-17360905.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17361004",
+      "file": "solar-17361004.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17370301",
+      "file": "solar-17370301.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17370826",
+      "file": "solar-17370826.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17380218",
+      "file": "solar-17380218.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17380815",
+      "file": "solar-17380815.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17390208",
+      "file": "solar-17390208.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17390804",
+      "file": "solar-17390804.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17391230",
+      "file": "solar-17391230.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17400128",
+      "file": "solar-17400128.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17400624",
+      "file": "solar-17400624.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17401218",
+      "file": "solar-17401218.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17410613",
+      "file": "solar-17410613.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17411208",
+      "file": "solar-17411208.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17420603",
+      "file": "solar-17420603.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17421127",
+      "file": "solar-17421127.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17430424",
+      "file": "solar-17430424.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17430523",
+      "file": "solar-17430523.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17431017",
+      "file": "solar-17431017.kml",
+      "kind": "Pe"
+    },
+    {
+      "date": "17431116",
+      "file": "solar-17431116.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17440412",
+      "file": "solar-17440412.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17441006",
+      "file": "solar-17441006.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17450402",
+      "file": "solar-17450402.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17450925",
+      "file": "solar-17450925.kml",
+      "kind": "Tm"
+    },
+    {
+      "date": "17460322",
+      "file": "solar-17460322.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17460915",
+      "file": "solar-17460915.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17470209",
+      "file": "solar-17470209.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17470311",
+      "file": "solar-17470311.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17470806",
+      "file": "solar-17470806.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17470904",
+      "file": "solar-17470904.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17480130",
+      "file": "solar-17480130.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17480725",
+      "file": "solar-17480725.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17490118",
+      "file": "solar-17490118.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17490714",
+      "file": "solar-17490714.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17500108",
+      "file": "solar-17500108.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17500703",
+      "file": "solar-17500703.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17501129",
+      "file": "solar-17501129.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17501228",
+      "file": "solar-17501228.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17510525",
+      "file": "solar-17510525.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17511118",
+      "file": "solar-17511118.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17520513",
+      "file": "solar-17520513.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17521106",
+      "file": "solar-17521106.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17530503",
+      "file": "solar-17530503.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17531026",
+      "file": "solar-17531026.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17540323",
+      "file": "solar-17540323.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17540422",
+      "file": "solar-17540422.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17540916",
+      "file": "solar-17540916.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17541016",
+      "file": "solar-17541016.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17550312",
+      "file": "solar-17550312.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17550906",
+      "file": "solar-17550906.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17560301",
+      "file": "solar-17560301.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17560825",
+      "file": "solar-17560825.kml",
+      "kind": "Am"
+    },
+    {
+      "date": "17570218",
+      "file": "solar-17570218.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17570814",
+      "file": "solar-17570814.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17580109",
+      "file": "solar-17580109.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17580208",
+      "file": "solar-17580208.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17580705",
+      "file": "solar-17580705.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17581230",
+      "file": "solar-17581230.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17590624",
+      "file": "solar-17590624.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17591219",
+      "file": "solar-17591219.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17600613",
+      "file": "solar-17600613.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17601207",
+      "file": "solar-17601207.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17610504",
+      "file": "solar-17610504.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17610603",
+      "file": "solar-17610603.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17611126",
+      "file": "solar-17611126.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17620424",
+      "file": "solar-17620424.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17621017",
+      "file": "solar-17621017.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17630413",
+      "file": "solar-17630413.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17631007",
+      "file": "solar-17631007.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17640401",
+      "file": "solar-17640401.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17640925",
+      "file": "solar-17640925.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17650219",
+      "file": "solar-17650219.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17650321",
+      "file": "solar-17650321.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17650816",
+      "file": "solar-17650816.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17650915",
+      "file": "solar-17650915.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17660209",
+      "file": "solar-17660209.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17660805",
+      "file": "solar-17660805.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17670130",
+      "file": "solar-17670130.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17670725",
+      "file": "solar-17670725.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17680119",
+      "file": "solar-17680119.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17680714",
+      "file": "solar-17680714.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17681209",
+      "file": "solar-17681209.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17690108",
+      "file": "solar-17690108.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17690604",
+      "file": "solar-17690604.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17691128",
+      "file": "solar-17691128.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17700525",
+      "file": "solar-17700525.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17701117",
+      "file": "solar-17701117.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17710514",
+      "file": "solar-17710514.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17711106",
+      "file": "solar-17711106.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17720403",
+      "file": "solar-17720403.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17720502",
+      "file": "solar-17720502.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17720927",
+      "file": "solar-17720927.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17721026",
+      "file": "solar-17721026.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17730323",
+      "file": "solar-17730323.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17730916",
+      "file": "solar-17730916.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17740312",
+      "file": "solar-17740312.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17740906",
+      "file": "solar-17740906.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17750301",
+      "file": "solar-17750301.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17750826",
+      "file": "solar-17750826.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17760121",
+      "file": "solar-17760121.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17760219",
+      "file": "solar-17760219.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17760715",
+      "file": "solar-17760715.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17760814",
+      "file": "solar-17760814.kml",
+      "kind": "Pb"
+    },
+    {
+      "date": "17770109",
+      "file": "solar-17770109.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17770705",
+      "file": "solar-17770705.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17771229",
+      "file": "solar-17771229.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17780624",
+      "file": "solar-17780624.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17781218",
+      "file": "solar-17781218.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17790516",
+      "file": "solar-17790516.kml",
+      "kind": "Pe"
+    },
+    {
+      "date": "17790614",
+      "file": "solar-17790614.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17791207",
+      "file": "solar-17791207.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17800504",
+      "file": "solar-17800504.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17801027",
+      "file": "solar-17801027.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17810423",
+      "file": "solar-17810423.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17811017",
+      "file": "solar-17811017.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17820412",
+      "file": "solar-17820412.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17821007",
+      "file": "solar-17821007.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17830303",
+      "file": "solar-17830303.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17830401",
+      "file": "solar-17830401.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17830827",
+      "file": "solar-17830827.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17830926",
+      "file": "solar-17830926.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17840220",
+      "file": "solar-17840220.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17840816",
+      "file": "solar-17840816.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17850209",
+      "file": "solar-17850209.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17850805",
+      "file": "solar-17850805.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17860130",
+      "file": "solar-17860130.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17860725",
+      "file": "solar-17860725.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17861220",
+      "file": "solar-17861220.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17870119",
+      "file": "solar-17870119.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17870615",
+      "file": "solar-17870615.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17871209",
+      "file": "solar-17871209.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17880604",
+      "file": "solar-17880604.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17881127",
+      "file": "solar-17881127.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17890524",
+      "file": "solar-17890524.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17891117",
+      "file": "solar-17891117.kml",
+      "kind": "H"
+    },
+    {
+      "date": "17900414",
+      "file": "solar-17900414.kml",
+      "kind": "Pe"
+    },
+    {
+      "date": "17900514",
+      "file": "solar-17900514.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17901008",
+      "file": "solar-17901008.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17901106",
+      "file": "solar-17901106.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17910403",
+      "file": "solar-17910403.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17910927",
+      "file": "solar-17910927.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17920322",
+      "file": "solar-17920322.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17920916",
+      "file": "solar-17920916.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17930312",
+      "file": "solar-17930312.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17930905",
+      "file": "solar-17930905.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17940131",
+      "file": "solar-17940131.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17940301",
+      "file": "solar-17940301.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17940726",
+      "file": "solar-17940726.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17940825",
+      "file": "solar-17940825.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17950121",
+      "file": "solar-17950121.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17950716",
+      "file": "solar-17950716.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17960110",
+      "file": "solar-17960110.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17960704",
+      "file": "solar-17960704.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17961229",
+      "file": "solar-17961229.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17970624",
+      "file": "solar-17970624.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17971218",
+      "file": "solar-17971218.kml",
+      "kind": "P"
+    },
+    {
+      "date": "17980515",
+      "file": "solar-17980515.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17981108",
+      "file": "solar-17981108.kml",
+      "kind": "T"
+    },
+    {
+      "date": "17990505",
+      "file": "solar-17990505.kml",
+      "kind": "A"
+    },
+    {
+      "date": "17991028",
+      "file": "solar-17991028.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18000424",
+      "file": "solar-18000424.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18001018",
+      "file": "solar-18001018.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18010314",
+      "file": "solar-18010314.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18010413",
+      "file": "solar-18010413.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18010908",
+      "file": "solar-18010908.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18011007",
+      "file": "solar-18011007.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18020304",
+      "file": "solar-18020304.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18020828",
+      "file": "solar-18020828.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18030221",
+      "file": "solar-18030221.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18030817",
+      "file": "solar-18030817.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18040211",
+      "file": "solar-18040211.kml",
+      "kind": "H"
+    },
+    {
+      "date": "18040805",
+      "file": "solar-18040805.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18050101",
+      "file": "solar-18050101.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18050130",
+      "file": "solar-18050130.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18050626",
+      "file": "solar-18050626.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18050726",
+      "file": "solar-18050726.kml",
+      "kind": "Pb"
+    },
+    {
+      "date": "18051221",
+      "file": "solar-18051221.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18060616",
+      "file": "solar-18060616.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18061210",
+      "file": "solar-18061210.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18070606",
+      "file": "solar-18070606.kml",
+      "kind": "H"
+    },
+    {
+      "date": "18071129",
+      "file": "solar-18071129.kml",
+      "kind": "H"
+    },
+    {
+      "date": "18080525",
+      "file": "solar-18080525.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18081019",
+      "file": "solar-18081019.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18081118",
+      "file": "solar-18081118.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18090414",
+      "file": "solar-18090414.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18091009",
+      "file": "solar-18091009.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18100404",
+      "file": "solar-18100404.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18100928",
+      "file": "solar-18100928.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18110324",
+      "file": "solar-18110324.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18110917",
+      "file": "solar-18110917.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18120212",
+      "file": "solar-18120212.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18120313",
+      "file": "solar-18120313.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18120807",
+      "file": "solar-18120807.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18120905",
+      "file": "solar-18120905.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18130201",
+      "file": "solar-18130201.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18130727",
+      "file": "solar-18130727.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18140121",
+      "file": "solar-18140121.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18140717",
+      "file": "solar-18140717.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18150110",
+      "file": "solar-18150110.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18150706",
+      "file": "solar-18150706.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18151230",
+      "file": "solar-18151230.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18160527",
+      "file": "solar-18160527.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18161119",
+      "file": "solar-18161119.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18170516",
+      "file": "solar-18170516.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18171109",
+      "file": "solar-18171109.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18180505",
+      "file": "solar-18180505.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18181029",
+      "file": "solar-18181029.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18190325",
+      "file": "solar-18190325.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18190424",
+      "file": "solar-18190424.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18190919",
+      "file": "solar-18190919.kml",
+      "kind": "Pe"
+    },
+    {
+      "date": "18191019",
+      "file": "solar-18191019.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18200314",
+      "file": "solar-18200314.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18200907",
+      "file": "solar-18200907.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18210304",
+      "file": "solar-18210304.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18210827",
+      "file": "solar-18210827.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18220221",
+      "file": "solar-18220221.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18220816",
+      "file": "solar-18220816.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18230112",
+      "file": "solar-18230112.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18230211",
+      "file": "solar-18230211.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18230708",
+      "file": "solar-18230708.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18230806",
+      "file": "solar-18230806.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18240101",
+      "file": "solar-18240101.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18240626",
+      "file": "solar-18240626.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18241220",
+      "file": "solar-18241220.kml",
+      "kind": "Am"
+    },
+    {
+      "date": "18250616",
+      "file": "solar-18250616.kml",
+      "kind": "H"
+    },
+    {
+      "date": "18251209",
+      "file": "solar-18251209.kml",
+      "kind": "H2"
+    },
+    {
+      "date": "18260605",
+      "file": "solar-18260605.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18261031",
+      "file": "solar-18261031.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18261129",
+      "file": "solar-18261129.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18270426",
+      "file": "solar-18270426.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18271020",
+      "file": "solar-18271020.kml",
+      "kind": "H"
+    },
+    {
+      "date": "18280414",
+      "file": "solar-18280414.kml",
+      "kind": "Hm"
+    },
+    {
+      "date": "18281009",
+      "file": "solar-18281009.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18290403",
+      "file": "solar-18290403.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18290928",
+      "file": "solar-18290928.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18300223",
+      "file": "solar-18300223.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18300324",
+      "file": "solar-18300324.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18300818",
+      "file": "solar-18300818.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18300917",
+      "file": "solar-18300917.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18310212",
+      "file": "solar-18310212.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18310807",
+      "file": "solar-18310807.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18320201",
+      "file": "solar-18320201.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18320727",
+      "file": "solar-18320727.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18330120",
+      "file": "solar-18330120.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18330717",
+      "file": "solar-18330717.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18340109",
+      "file": "solar-18340109.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18340607",
+      "file": "solar-18340607.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18341130",
+      "file": "solar-18341130.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18350527",
+      "file": "solar-18350527.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18351120",
+      "file": "solar-18351120.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18360515",
+      "file": "solar-18360515.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18361109",
+      "file": "solar-18361109.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18370405",
+      "file": "solar-18370405.kml",
+      "kind": "Pe"
+    },
+    {
+      "date": "18370504",
+      "file": "solar-18370504.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18371029",
+      "file": "solar-18371029.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18380325",
+      "file": "solar-18380325.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18380918",
+      "file": "solar-18380918.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18390315",
+      "file": "solar-18390315.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18390907",
+      "file": "solar-18390907.kml",
+      "kind": "Am"
+    },
+    {
+      "date": "18400304",
+      "file": "solar-18400304.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18400827",
+      "file": "solar-18400827.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18410122",
+      "file": "solar-18410122.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18410221",
+      "file": "solar-18410221.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18410718",
+      "file": "solar-18410718.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18410816",
+      "file": "solar-18410816.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18420111",
+      "file": "solar-18420111.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18420708",
+      "file": "solar-18420708.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18421231",
+      "file": "solar-18421231.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18430627",
+      "file": "solar-18430627.kml",
+      "kind": "H"
+    },
+    {
+      "date": "18431221",
+      "file": "solar-18431221.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18440616",
+      "file": "solar-18440616.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18441110",
+      "file": "solar-18441110.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18441209",
+      "file": "solar-18441209.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18450506",
+      "file": "solar-18450506.kml",
+      "kind": "An"
+    },
+    {
+      "date": "18451030",
+      "file": "solar-18451030.kml",
+      "kind": "H"
+    },
+    {
+      "date": "18460425",
+      "file": "solar-18460425.kml",
+      "kind": "H"
+    },
+    {
+      "date": "18461020",
+      "file": "solar-18461020.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18470415",
+      "file": "solar-18470415.kml",
+      "kind": "T"
+    },
+    {
+      "date": "18471009",
+      "file": "solar-18471009.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18480305",
+      "file": "solar-18480305.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18480403",
+      "file": "solar-18480403.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18480828",
+      "file": "solar-18480828.kml",
+      "kind": "Pe"
+    },
+    {
+      "date": "18480927",
+      "file": "solar-18480927.kml",
+      "kind": "P"
+    },
+    {
+      "date": "18490223",
+      "file": "solar-18490223.kml",
+      "kind": "A"
+    },
+    {
+      "date": "18490818",
+      "file": "solar-18490818.kml",
+      "kind": "T"
+    },
+    {
       "date": "18500212",
       "file": "solar-18500212.kml",
       "kind": "A"
@@ -146,6 +1771,11 @@
       "kind": "P"
     },
     {
+      "date": "18621121",
+      "file": "solar-18621121.kml",
+      "kind": "P"
+    },
+    {
       "date": "18621221",
       "file": "solar-18621221.kml",
       "kind": "P"
@@ -234,6 +1864,11 @@
       "date": "18700628",
       "file": "solar-18700628.kml",
       "kind": "P"
+    },
+    {
+      "date": "18700728",
+      "file": "solar-18700728.kml",
+      "kind": "Pb"
     },
     {
       "date": "18701222",
@@ -344,6 +1979,11 @@
       "date": "18800707",
       "file": "solar-18800707.kml",
       "kind": "A"
+    },
+    {
+      "date": "18801202",
+      "file": "solar-18801202.kml",
+      "kind": "P"
     },
     {
       "date": "18801231",
@@ -551,6 +2191,11 @@
       "kind": "A"
     },
     {
+      "date": "18981213",
+      "file": "solar-18981213.kml",
+      "kind": "P"
+    },
+    {
       "date": "18990111",
       "file": "solar-18990111.kml",
       "kind": "P"
@@ -756,6 +2401,11 @@
       "kind": "A"
     },
     {
+      "date": "19161224",
+      "file": "solar-19161224.kml",
+      "kind": "P"
+    },
+    {
       "date": "19170123",
       "file": "solar-19170123.kml",
       "kind": "P"
@@ -891,6 +2541,11 @@
       "kind": "T-"
     },
     {
+      "date": "19280617",
+      "file": "solar-19280617.kml",
+      "kind": "Pb"
+    },
+    {
       "date": "19281112",
       "file": "solar-19281112.kml",
       "kind": "P"
@@ -959,6 +2614,11 @@
       "date": "19340810",
       "file": "solar-19340810.kml",
       "kind": "A"
+    },
+    {
+      "date": "19350105",
+      "file": "solar-19350105.kml",
+      "kind": "Pe"
     },
     {
       "date": "19350203",
@@ -1168,6 +2828,11 @@
     {
       "date": "19530214",
       "file": "solar-19530214.kml",
+      "kind": "P"
+    },
+    {
+      "date": "19530711",
+      "file": "solar-19530711.kml",
       "kind": "P"
     },
     {
@@ -2331,6 +3996,11 @@
       "kind": "P"
     },
     {
+      "date": "20580621",
+      "file": "solar-20580621.kml",
+      "kind": "Pb"
+    },
+    {
       "date": "20581116",
       "file": "solar-20581116.kml",
       "kind": "P"
@@ -2398,6 +4068,11 @@
     {
       "date": "20650205",
       "file": "solar-20650205.kml",
+      "kind": "P"
+    },
+    {
+      "date": "20650703",
+      "file": "solar-20650703.kml",
       "kind": "P"
     },
     {
@@ -2599,6 +4274,11 @@
       "date": "20830216",
       "file": "solar-20830216.kml",
       "kind": "P"
+    },
+    {
+      "date": "20830715",
+      "file": "solar-20830715.kml",
+      "kind": "Pe"
     },
     {
       "date": "20830813",
@@ -3358,6 +5038,621 @@
     {
       "date": "21491230",
       "file": "solar-21491230.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21500625",
+      "file": "solar-21500625.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21501219",
+      "file": "solar-21501219.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21510614",
+      "file": "solar-21510614.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21511208",
+      "file": "solar-21511208.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21520504",
+      "file": "solar-21520504.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21520603",
+      "file": "solar-21520603.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21521028",
+      "file": "solar-21521028.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21521126",
+      "file": "solar-21521126.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21530423",
+      "file": "solar-21530423.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21531017",
+      "file": "solar-21531017.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21540412",
+      "file": "solar-21540412.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21541007",
+      "file": "solar-21541007.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21550402",
+      "file": "solar-21550402.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21550926",
+      "file": "solar-21550926.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21560221",
+      "file": "solar-21560221.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21560816",
+      "file": "solar-21560816.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21570209",
+      "file": "solar-21570209.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21570805",
+      "file": "solar-21570805.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21580130",
+      "file": "solar-21580130.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21580725",
+      "file": "solar-21580725.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21590119",
+      "file": "solar-21590119.kml",
+      "kind": "A+"
+    },
+    {
+      "date": "21590616",
+      "file": "solar-21590616.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21590715",
+      "file": "solar-21590715.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21591209",
+      "file": "solar-21591209.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21600604",
+      "file": "solar-21600604.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21601127",
+      "file": "solar-21601127.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21610525",
+      "file": "solar-21610525.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21611117",
+      "file": "solar-21611117.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21620514",
+      "file": "solar-21620514.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21621107",
+      "file": "solar-21621107.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21630403",
+      "file": "solar-21630403.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21630928",
+      "file": "solar-21630928.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21631027",
+      "file": "solar-21631027.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21640323",
+      "file": "solar-21640323.kml",
+      "kind": "H"
+    },
+    {
+      "date": "21640916",
+      "file": "solar-21640916.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21650312",
+      "file": "solar-21650312.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21650905",
+      "file": "solar-21650905.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21660302",
+      "file": "solar-21660302.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21660825",
+      "file": "solar-21660825.kml",
+      "kind": "An"
+    },
+    {
+      "date": "21670121",
+      "file": "solar-21670121.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21670716",
+      "file": "solar-21670716.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21680110",
+      "file": "solar-21680110.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21680705",
+      "file": "solar-21680705.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21681229",
+      "file": "solar-21681229.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21690625",
+      "file": "solar-21690625.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21691218",
+      "file": "solar-21691218.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21700516",
+      "file": "solar-21700516.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21700614",
+      "file": "solar-21700614.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21701108",
+      "file": "solar-21701108.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21701207",
+      "file": "solar-21701207.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21710505",
+      "file": "solar-21710505.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21711029",
+      "file": "solar-21711029.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21720423",
+      "file": "solar-21720423.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21721017",
+      "file": "solar-21721017.kml",
+      "kind": "H3"
+    },
+    {
+      "date": "21730412",
+      "file": "solar-21730412.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21731007",
+      "file": "solar-21731007.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21740303",
+      "file": "solar-21740303.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21740401",
+      "file": "solar-21740401.kml",
+      "kind": "Pb"
+    },
+    {
+      "date": "21740827",
+      "file": "solar-21740827.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21750221",
+      "file": "solar-21750221.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21750816",
+      "file": "solar-21750816.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21760210",
+      "file": "solar-21760210.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21760804",
+      "file": "solar-21760804.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21770129",
+      "file": "solar-21770129.kml",
+      "kind": "An"
+    },
+    {
+      "date": "21770626",
+      "file": "solar-21770626.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21770725",
+      "file": "solar-21770725.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21771220",
+      "file": "solar-21771220.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21780616",
+      "file": "solar-21780616.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21781209",
+      "file": "solar-21781209.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21790605",
+      "file": "solar-21790605.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21791128",
+      "file": "solar-21791128.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21800524",
+      "file": "solar-21800524.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21801117",
+      "file": "solar-21801117.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21810414",
+      "file": "solar-21810414.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21810513",
+      "file": "solar-21810513.kml",
+      "kind": "Pb"
+    },
+    {
+      "date": "21811008",
+      "file": "solar-21811008.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21811107",
+      "file": "solar-21811107.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21820403",
+      "file": "solar-21820403.kml",
+      "kind": "H"
+    },
+    {
+      "date": "21820927",
+      "file": "solar-21820927.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21830323",
+      "file": "solar-21830323.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21830916",
+      "file": "solar-21830916.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21840312",
+      "file": "solar-21840312.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21840904",
+      "file": "solar-21840904.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21850131",
+      "file": "solar-21850131.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21850726",
+      "file": "solar-21850726.kml",
+      "kind": "Ts"
+    },
+    {
+      "date": "21860120",
+      "file": "solar-21860120.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21860716",
+      "file": "solar-21860716.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21870109",
+      "file": "solar-21870109.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21870706",
+      "file": "solar-21870706.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21871229",
+      "file": "solar-21871229.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21880526",
+      "file": "solar-21880526.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21880624",
+      "file": "solar-21880624.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21881118",
+      "file": "solar-21881118.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21881218",
+      "file": "solar-21881218.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21890515",
+      "file": "solar-21890515.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21891108",
+      "file": "solar-21891108.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21900504",
+      "file": "solar-21900504.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21901029",
+      "file": "solar-21901029.kml",
+      "kind": "H"
+    },
+    {
+      "date": "21910423",
+      "file": "solar-21910423.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21911018",
+      "file": "solar-21911018.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21920313",
+      "file": "solar-21920313.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21920412",
+      "file": "solar-21920412.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21920906",
+      "file": "solar-21920906.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21930303",
+      "file": "solar-21930303.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21930826",
+      "file": "solar-21930826.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21940221",
+      "file": "solar-21940221.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21940816",
+      "file": "solar-21940816.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21950210",
+      "file": "solar-21950210.kml",
+      "kind": "An"
+    },
+    {
+      "date": "21950707",
+      "file": "solar-21950707.kml",
+      "kind": "Pe"
+    },
+    {
+      "date": "21950805",
+      "file": "solar-21950805.kml",
+      "kind": "Ts"
+    },
+    {
+      "date": "21951231",
+      "file": "solar-21951231.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21960626",
+      "file": "solar-21960626.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21961219",
+      "file": "solar-21961219.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21970615",
+      "file": "solar-21970615.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21971209",
+      "file": "solar-21971209.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21980604",
+      "file": "solar-21980604.kml",
+      "kind": "A"
+    },
+    {
+      "date": "21981128",
+      "file": "solar-21981128.kml",
+      "kind": "T"
+    },
+    {
+      "date": "21990425",
+      "file": "solar-21990425.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21990524",
+      "file": "solar-21990524.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21991019",
+      "file": "solar-21991019.kml",
+      "kind": "P"
+    },
+    {
+      "date": "21991118",
+      "file": "solar-21991118.kml",
+      "kind": "P"
+    },
+    {
+      "date": "22000414",
+      "file": "solar-22000414.kml",
+      "kind": "T"
+    },
+    {
+      "date": "22001009",
+      "file": "solar-22001009.kml",
       "kind": "A"
     }
   ]
