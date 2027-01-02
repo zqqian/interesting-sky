@@ -33,6 +33,7 @@ skip_render:
   - sxwnl.html
   - astronomical-database/*.html
   - eclipse-calendar/**
+  - LunarEclipse/**
 # Writing
 new_post_name: :title.md # File name of new posts
 default_layout: post
